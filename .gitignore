@@ -1,0 +1,11 @@
+# Build / run output
+/output/
+output/
+*.pyc
+__pycache__/
+
+# Editors & OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
